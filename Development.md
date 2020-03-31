@@ -1,4 +1,5 @@
 Get started
+
 required dependencies:
 - Qt5 (Core/Widgets/GUI module)
 
